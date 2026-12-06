@@ -1,0 +1,147 @@
+[
+  {
+    "id": "dark-mobile-studio",
+    "name": "冷光手持手机",
+    "path": "assets/vault/dark-mobile-studio.jpg",
+    "sha256": "9c2bf29cb912c5b8c7c97e7c5d1fde1b6c8227ce47799243be7d26ed1089d425",
+    "kind": "asset",
+    "styleTags": [
+      "obsidian-glass"
+    ],
+    "topics": [
+      "AI 工具教程",
+      "手机派活",
+      "远程指令"
+    ],
+    "usage": "用于手机远程派活开场与斜切转场，竖幅保留手和设备的接触。",
+    "origin": "项目原创 AI 生成素材",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-warm-afternoon",
+    "name": "午后百叶窗暖阳书桌",
+    "path": "assets/vault/cinema-warm-afternoon.jpg",
+    "sha256": "1f5c36177d6b4ba651caf75836e9ce04db6b0967233aec00404ef3390d3680da",
+    "kind": "asset",
+    "styleTags": [
+      "lange-warm-paper"
+    ],
+    "topics": [
+      "口播观点金句",
+      "软件实操教程",
+      "数据分析复盘"
+    ],
+    "usage": "抹茶宣纸与晨曦杏桃温暖杂志胶片氛围",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-neon-rain",
+    "name": "赛博霓虹雨夜都市",
+    "path": "assets/vault/cinema-neon-rain.jpg",
+    "sha256": "97f531500daa1a4dfa54566f1325a266fc3bf776aee949a79bf74d85ff9024a3",
+    "kind": "asset",
+    "styleTags": [
+      "obsidian-glass"
+    ],
+    "topics": [
+      "产品功能演示",
+      "工具评测对比",
+      "口播观点金句"
+    ],
+    "usage": "深色主题视觉冲击、双透视对比与开场全谱系连切",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-vault-corridor",
+    "name": "博物馆光影策展长廊",
+    "path": "assets/vault/cinema-vault-corridor.jpg",
+    "sha256": "298a4d4747f388ad838e9569ac995e08b745ccf88a8062bcfabea99bbb215236",
+    "kind": "asset",
+    "styleTags": [
+      "nordic-mist-blue"
+    ],
+    "topics": [
+      "AI工作流拆解",
+      "产品功能演示",
+      "数据分析复盘"
+    ],
+    "usage": "素材沉淀库隐喻、手机实时渲染回显与空间叙事",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-aerial-metropolis",
+    "name": "航拍蓝调都市金色车流",
+    "path": "assets/vault/cinema-aerial-metropolis.jpg",
+    "sha256": "14626bb206467ed026fdd1003a8d4a1d7b03571efa797440f3450a6a357b6473",
+    "kind": "asset",
+    "styleTags": [
+      "obsidian-glass"
+    ],
+    "topics": [
+      "产品功能演示",
+      "数据分析复盘",
+      "工具评测对比"
+    ],
+    "usage": "开场深色赛博切换高反差主视觉与未来都市鸟瞰",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-skybridge-horizon",
+    "name": "云海悬空玻璃天桥",
+    "path": "assets/vault/cinema-skybridge-horizon.jpg",
+    "sha256": "c505e80603e58ccd93855c428aebe61f6c82265210e191a8565aeb783ce5e0b9",
+    "kind": "asset",
+    "styleTags": [
+      "nordic-mist-blue",
+      "lange-warm-paper"
+    ],
+    "topics": [
+      "AI工作流拆解",
+      "产品功能演示",
+      "口播观点金句"
+    ],
+    "usage": "科技与宏大视角对比、选型台视觉标杆",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-desert-monolith",
+    "name": "落日金沙与极简石亭",
+    "path": "assets/vault/cinema-desert-monolith.jpg",
+    "sha256": "aed9ad5236b26b58192d1020999d5bb8ba6bc4f2066d91a0f4f513e5ae11de14",
+    "kind": "asset",
+    "styleTags": [
+      "lange-warm-paper"
+    ],
+    "topics": [
+      "口播观点金句",
+      "数据分析复盘",
+      "AI工作流拆解"
+    ],
+    "usage": "强光影纵深人文自然大片与杂志分章大幕",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  },
+  {
+    "id": "cinema-glacier-mirror-red",
+    "name": "雪山镜湖与红衣旅人",
+    "path": "assets/vault/cinema-glacier-mirror-red.jpg",
+    "sha256": "bc942e11fb87704f50c0dc817fd60fa62126f7b622013c9379558216ec42ee4d",
+    "kind": "asset",
+    "styleTags": [
+      "nordic-mist-blue"
+    ],
+    "topics": [
+      "产品功能演示",
+      "口播观点金句",
+      "AI工作流拆解"
+    ],
+    "usage": "清透浅色系与高饱和红点缀的极致对称电影大片",
+    "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+    "redistributable": true
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "id": "crisp-violet",
+  "name": "清锐紫白",
+  "englishName": "Crisp Violet",
+  "version": "1.0.0",
+  "status": "stable",
+  "tagline": "清脆纸面 × 电光紫高亮 × 零遮挡软件实录推镜",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "suitableForms": [
+    "软件实操教程",
+    "效率工具拆解",
+    "原理图解科普"
+  ],
+  "suitableTopics": [
+    "AI 工具教程",
+    "效率技巧盘点",
+    "产品功能演示",
+    "代码与工作流"
+  ],
+  "defaultTemplateId": "software-tutorial",
+  "tokensEntry": "src/styles/crisp-violet/tokens.ts",
+  "swatches": [
+    "#FFFFFF",
+    "#F6F5FB",
+    "#161423",
+    "#6338E0",
+    "#EDE8FF",
+    "#0F766E"
+  ],
+  "audioBenchmark": {
+    "bgmStyle": "教学轻卡点纯器乐 + 人声自动闪避",
+    "targetRmsDbfs": "-20.7 ~ -21.0 dBFS",
+    "peakCeilingDbfs": "-3.0 ~ -5.0 dBFS",
+    "sfxPack": [
+      "whoosh-soft",
+      "keycap-click",
+      "result-chime"
+    ]
+  }
+}

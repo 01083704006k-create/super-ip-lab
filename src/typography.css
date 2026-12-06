@@ -1,0 +1,3 @@
+/* 两个播放器共用系统字库和盒模型，离线导出时保持相同的行框。 */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; -webkit-font-smoothing: antialiased; }

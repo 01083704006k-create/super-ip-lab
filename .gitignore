@@ -1,0 +1,17 @@
+node_modules/
+dist/
+out/
+.cache/
+.qa/
+*.log
+.DS_Store
+Thumbs.db
+public/lan-visual.js*
+.env*
+*.mov
+*.mkv
+*.mp4
+!public/gold/clean.mp4
+
+public/gold/*.html
+/node_modules

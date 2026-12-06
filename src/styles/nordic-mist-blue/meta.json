@@ -1,0 +1,37 @@
+{
+  "id": "nordic-mist-blue",
+  "name": "冰川雾蓝",
+  "englishName": "Nordic Mist Blue",
+  "version": "4.0.0",
+  "status": "stable",
+  "tagline": "冰雾蓝白画布配深海蓝墨与钴蓝高光，呈现 Apple / Linear 浅色实验室的冷静通透感。",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "suitableForms": [
+    "产品界面巡航",
+    "科技发布片",
+    "软件操作教程"
+  ],
+  "suitableTopics": [
+    "产品功能演示",
+    "AI 工具教程",
+    "代码与工作流"
+  ],
+  "defaultTemplateId": "software-tutorial",
+  "tokensEntry": "src/styles/nordic-mist-blue/tokens.ts",
+  "swatches": [
+    "#EFF4FA",
+    "#17223B",
+    "#2563EB",
+    "#0891B2"
+  ],
+  "audioBenchmark": {
+    "sfxPack": [
+      "focus-pull",
+      "transient-hit",
+      "film-sweep"
+    ]
+  }
+}

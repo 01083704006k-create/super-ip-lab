@@ -1,0 +1,20 @@
+#micro{top:13.2%;left:6.2%;right:6.2%;height:30px;font:500 15.66px/1.45 "Helvetica Neue",sans-serif;letter-spacing:.22em;border-bottom:2px solid #a8a29888}
+#micro::after{width:25%;height:10px}
+#warm-cinema-full #main-title{top:291px;transform:none;font-family:"PingFang SC","Heiti SC",sans-serif;font-weight:900;font-size:min(85.86px,var(--fit-main,85.86px));letter-spacing:.035em;line-height:1.18;text-shadow:0 3px 6px #0009;filter:none}
+#warm-cinema-full #topic{top:402px;transform:none;font:400 min(42.66px,var(--fit-sub,42.66px))/1.3 "PingFang SC",sans-serif;padding:11px 25px;letter-spacing:.025em;background:linear-gradient(90deg,#08070618,#08070699 15%,#08070699 85%,#08070618);border-radius:6px}
+#nameplate{top:59.1%;right:17.6%;line-height:1;text-shadow:0 2px 9px #160e06,0 0 3px #160e06}
+#nameplate .brand-code{font:500 14px/1.4 "Helvetica Neue",sans-serif;letter-spacing:.14em;margin-bottom:6px}
+#nameplate .name{font:400 65.88px/1.16 "Songti SC","STSong","Museum Song",serif;letter-spacing:.07em;padding-bottom:7px}
+#nameplate .name:after{width:100%;height:2px;background:var(--line)!important}
+#nameplate .role,#nameplate .proof{font:400 26.78px/1.38 "PingFang SC",sans-serif;letter-spacing:.025em;margin:0}
+#nameplate .role{margin-top:9px}
+#warm-cinema-full .caption{left:3.5%;right:3.5%;bottom:auto;top:77.4%;translate:0 -50%;padding:0;min-height:0;display:block;text-align:center;background:none;font:450 50.98px/1.52 "Songti SC","STSong","Museum Song",serif;letter-spacing:.015em;color:#fffaf0;text-shadow:0 2.4px 6px #000,0 1px 2.4px #000b;text-wrap:balance}
+#warm-cinema-full .caption-text{display:inline;padding:5px 18px 7px;box-decoration-break:clone;-webkit-box-decoration-break:clone;background:linear-gradient(90deg,rgba(15,12,10,.08),rgba(15,12,10,.58) 17px,rgba(15,12,10,.66) 50%,rgba(15,12,10,.58) calc(100% - 17px),rgba(15,12,10,.08));border-radius:7px}
+#warm-cinema-full .caption .accent{font:inherit;letter-spacing:inherit;margin:0}
+#c0 .caption-text:has(.accent) .accent{white-space:nowrap}
+#warm-cinema-full #c0{left:17%;right:17%}
+#warm-cinema-full .pip-card,#warm-cinema-full #structure{display:none!important}
+#warm-cinema-full:not(.baked) #interview-hint{display:block!important;position:absolute;top:35%;right:6%;max-width:35%;color:#fff9ed;text-align:right;padding:12.96px 16.74px 10.26px;background:linear-gradient(90deg,transparent,#19150f66);border-right:2.6px solid var(--brand-tone,#dbbd7e);text-shadow:0 2.16px 6.48px #24190b;pointer-events:none;opacity:0}
+#interview-hint small{display:block;font:450 22.14px/1.4 "PingFang SC",sans-serif;letter-spacing:.1em}
+#interview-hint strong{display:block;color:var(--brand-tone,#f3d69a);font:500 36.72px/1.35 "Songti SC",serif}
+#interview-hint i{display:block;margin-left:auto;margin-top:6.48px;width:75%;height:2px;background:linear-gradient(90deg,transparent,var(--brand-tone,#d7ba7d));transform-origin:right}

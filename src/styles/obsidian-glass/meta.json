@@ -1,0 +1,38 @@
+{
+  "id": "obsidian-glass",
+  "name": "暗黑发布会",
+  "englishName": "Obsidian Glass",
+  "version": "3.0.0",
+  "status": "stable",
+  "tagline": "冷蓝折光照亮墨黑玻璃，琥珀光线沿器材边缘游走。",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "suitableForms": [
+    "科技发布片",
+    "软件实操教程",
+    "原理图解科普"
+  ],
+  "suitableTopics": [
+    "AI 工具教程",
+    "产品功能演示",
+    "创作工作流"
+  ],
+  "defaultTemplateId": "software-tutorial",
+  "tokensEntry": "src/styles/obsidian-glass/tokens.ts",
+  "swatches": [
+    "#07090F",
+    "#121826",
+    "#F0F5FA",
+    "#38BDF8",
+    "#F59E0B"
+  ],
+  "audioBenchmark": {
+    "sfxPack": [
+      "focus-pull",
+      "transient-hit",
+      "film-sweep"
+    ]
+  }
+}

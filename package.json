@@ -1,0 +1,35 @@
+{
+  "name": "super-ip-lab",
+  "version": "5.0.0-community",
+  "private": false,
+  "type": "module",
+  "description": "SUPER IP LAB：可在线切换画风、实时改字预览并一键复制参数给 AI 渲染成片的 Remotion 视频风格工作台",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build-registry": "node scripts/build-registry.mjs",
+    "check:registry": "node scripts/build-registry.mjs --check",
+    "prebuild": "npm run check:registry && npm run build-visual",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check:privacy": "node scripts/check-privacy.mjs",
+    "build-visual": "node scripts/demo.mjs && esbuild src/showcase/Visual.tsx --bundle --minify --define:process.env.NODE_ENV=\\\"production\\\" --outfile=public/lan-visual.js",
+    "predev": "npm run build-visual"
+  },
+  "dependencies": {
+    "@remotion/player": "4.0.547",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.547",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "1.65.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

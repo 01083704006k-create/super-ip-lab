@@ -1,0 +1,21 @@
+{
+  "id": "software-tutorial",
+  "name": "软件实操教程（全流程样板）",
+  "kind": "template",
+  "styleId": "lange-warm-paper",
+  "summary": "从计划模式的开场钩子进入焦点目录，推近录屏操作，拆解执行层级，落在资料档案。",
+  "forms": ["软件实操教程", "效率工具拆解"],
+  "topics": ["AI 工具教程", "效率技巧盘点", "产品功能演示"],
+  "formats": ["16:9", "9:16"],
+  "fps": 24,
+  "durationInFrames": 456,
+  "entry": "src/templates/software-tutorial/SoftwareTutorialVideo.tsx",
+  "components": [
+    "kinetic-hook-hero",
+    "directory-grid-card",
+    "screencast-focus-shell",
+    "layered-architecture-stack",
+    "ending-cta-card"
+  ],
+  "fx": ["fx-cinematic-transitions"]
+}

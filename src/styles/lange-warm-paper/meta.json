@@ -1,0 +1,41 @@
+{
+  "id": "lange-warm-paper",
+  "name": "蓝哥暖纸电影",
+  "englishName": "Lan Ge Warm Paper",
+  "version": "2.0.0",
+  "status": "stable",
+  "tagline": "铜制旋钮、磨砂铝与翡翠玻璃融进暖纸，声波随设备动作起伏。",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "suitableForms": [
+    "软件实操教程",
+    "原理图解科普",
+    "效率工具拆解"
+  ],
+  "suitableTopics": [
+    "AI 工具教程",
+    "架构分层",
+    "产品功能演示",
+    "效率技巧盘点"
+  ],
+  "defaultTemplateId": "software-tutorial",
+  "tokensEntry": "src/styles/lange-warm-paper/tokens.ts",
+  "swatches": [
+    "#FAF6EE",
+    "#F3EDE1",
+    "#FFFFFF",
+    "#18191F",
+    "#EA580C",
+    "#0D9488",
+    "#BE123C"
+  ],
+  "audioBenchmark": {
+    "sfxPack": [
+      "whoosh-soft",
+      "keycap-click",
+      "result-chime"
+    ]
+  }
+}
