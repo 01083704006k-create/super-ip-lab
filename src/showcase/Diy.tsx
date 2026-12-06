@@ -39,10 +39,10 @@ export function Diy({edits,mix,update,undo,redo,exit,library}:{edits:Record<stri
  <h3>主标题特效 <small>可叠加字体</small></h3>
  <div className="choices">{['原版标题','经典宋体','醒目黑体','流光标题','霓虹呼吸','鎏金浮雕','电影描边','双色渐变'].map((n,i)=><button key={n} aria-pressed={(mix.heading||'原版标题')===n} onClick={()=>{const next={...mix.fonts};if(i===1||i===2)delete next.主标题;update({...mix,heading:n,fonts:next});if(i===3||i===4)watch()}}><b className={'type'+i}>字</b>{n}</button>)}</div>
  <details open className="lan-shelf"><summary>字体素材库 · 20 款</summary>
- <style>{fonts.map((_,i)=>face(i)).join('')}</style>
+ <style>{fonts.map((_,i)=>i<12?"":face(i)).join('')}</style>
  <div className="choices">{Object.keys(targets).map(n=><button key={n} aria-pressed={target===n} onClick={()=>setTarget(n)}>{n}</button>)}</div>
  <small>前 12 款可随 HTML 携带，后 8 款使用本机字体。</small>
- <div className="lan-fonts choices">{fonts.map(([name,,weight],i)=><button key={name} aria-label={name} aria-pressed={mix.fonts?.[target]===i} onClick={()=>update({...mix,fonts:{...mix.fonts,[target]:i}})}><span style={{fontFamily:'Lan'+i,fontWeight:weight??400}}>流量选题</span><small>{name}</small></button>)}</div>
+ <div className="lan-fonts choices">{fonts.map(([name,,weight],i)=><button key={name} aria-label={name} aria-pressed={mix.fonts?.[target]===i} onClick={()=>update({...mix,fonts:{...mix.fonts,[target]:i}})}>{i<12?<svg width="84" height="26" fill="currentColor" aria-hidden="true"><use href={'./font-samples.svg#f'+i}/></svg>:<span style={{fontFamily:'Lan'+i,fontWeight:weight??400}}>流量选题</span>}<small>{name}</small></button>)}</div>
  <button className="here" onClick={()=>{const next={...mix.fonts};delete next[target];update({...mix,fonts:next})}}>恢复{target}原字体</button>
  </details>
  <details className="lan-shelf" open><summary>视觉组件 · 8 款</summary>
