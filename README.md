@@ -1,5 +1,9 @@
 # SUPER IP LAB
 
+[打开在线工作台](https://01083704006k-create.github.io/super-ip-lab/) · [直接体验 DIY](https://01083704006k-create.github.io/super-ip-lab/?diy=1)
+
+无需安装或登录。使用公开示例画面，修改仅保存在当前浏览器。
+
 <img src="./public/super-ip-lab.svg" width="84" alt="SUPER IP LAB">
 
 中文视频包装工作台。可搭配标题字效、字体、名片、动态组件和转场，支持四色对比及离线 HTML 预览。
