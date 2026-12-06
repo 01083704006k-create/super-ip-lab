@@ -1,0 +1,1783 @@
+{
+  "schemaVersion": 1,
+  "styles": [
+    {
+      "id": "crisp-violet",
+      "kind": "style",
+      "name": "清锐紫白",
+      "summary": "清脆纸面 × 电光紫高亮 × 零遮挡软件实录推镜",
+      "forms": [
+        "软件实操教程",
+        "效率工具拆解",
+        "原理图解科普"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "效率技巧盘点",
+        "产品功能演示",
+        "代码与工作流"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/styles/crisp-violet/tokens.ts",
+      "defaultProps": {
+        "styleId": "crisp-violet"
+      },
+      "tokensEntry": "src/styles/crisp-violet/tokens.ts",
+      "defaultTemplateId": "software-tutorial",
+      "swatches": [
+        "#FFFFFF",
+        "#F6F5FB",
+        "#161423",
+        "#6338E0",
+        "#EDE8FF",
+        "#0F766E"
+      ],
+      "safeArea": {
+        "landscape": {
+          "top": 64,
+          "right": 96,
+          "bottom": 132,
+          "left": 96
+        },
+        "portrait": {
+          "top": 210,
+          "right": 168,
+          "bottom": 440,
+          "left": 72
+        }
+      },
+      "audioBenchmark": {
+        "bgmStyle": "教学轻卡点商用纯器乐（跳过前奏从鼓点切入，人声自动闪避）",
+        "referenceNote": "同类 AI 教程基准参考：Mixkit #371 等级质感，14.2s 落拍切入并比常规试听压轻约 2 dB",
+        "targetRmsDbfs": "-20.7 ~ -21.0 dBFS",
+        "peakCeilingDbfs": "-3.0 ~ -5.0 dBFS",
+        "sfxHints": [
+          "切章轻风声 Whoosh (0.2s)",
+          "快捷键机械敲击声 Keycap",
+          "AI 结论柔和提示音 Chime"
+        ],
+        "sfxPack": [
+          "whoosh-soft",
+          "keycap-click",
+          "result-chime"
+        ]
+      },
+      "coverGuideline": {
+        "headlineRule": "2 行强对比大字（上白下暖黄），总字数 ≤ 12 字，点名工具 + 核心收益",
+        "accentColor": "#FFD54F",
+        "safeZoneNote": "3:4 竖版避开抖音主页左上「置顶」与左下「♡ 点赞」，定稿前必须缩至 3 列小图核验"
+      },
+      "semanticScale": {
+        "neutral": {
+          "bg1": "#FFFFFF",
+          "bg2": "#F6F5FB",
+          "surface3": "#FAF8FF",
+          "surface4": "#F5F1FC",
+          "surface5": "#EEEAF8",
+          "border6": "#DDD6F7",
+          "border7": "#CBC2E9",
+          "border8": "#B1A6CF",
+          "solid9": "#8E82AE",
+          "solid10": "#716689",
+          "ink11": "#524D69",
+          "ink12": "#161423"
+        },
+        "accent": {
+          "bg1": "#FDFCFF",
+          "bg2": "#FAF8FF",
+          "surface3": "#EDE8FF",
+          "surface4": "#E4D9FC",
+          "surface5": "#DBCBFA",
+          "border6": "#CDBAF7",
+          "border7": "#B59CF4",
+          "border8": "#9575F1",
+          "solid9": "#6338E0",
+          "solid10": "#5630CB",
+          "ink11": "#3A1F8A",
+          "ink12": "#2D1D59"
+        },
+        "success": {
+          "bg1": "#FAFDFC",
+          "bg2": "#F3FAF9",
+          "surface3": "#E6F7F5",
+          "surface4": "#D3EFEA",
+          "surface5": "#BFE6E0",
+          "border6": "#A1D6CF",
+          "border7": "#72BFB5",
+          "border8": "#40A89D",
+          "solid9": "#0F766E",
+          "solid10": "#0D6A63",
+          "ink11": "#095A54",
+          "ink12": "#123F3B"
+        },
+        "danger": {
+          "bg1": "#FFFBFB",
+          "bg2": "#FFF7F8",
+          "surface3": "#FFF1F2",
+          "surface4": "#FFE1E7",
+          "surface5": "#FFD2DD",
+          "border6": "#F9B8C9",
+          "border7": "#F28CA7",
+          "border8": "#F05C81",
+          "solid9": "#E11D48",
+          "solid10": "#BE123C",
+          "ink11": "#A51138",
+          "ink12": "#580C22"
+        }
+      },
+      "motionSpec": {
+        "revealSeconds": 0.44,
+        "lagSeconds": {
+          "near": 0.05,
+          "mid": 0.08333333333333333,
+          "far": 0.11666666666666667
+        }
+      },
+      "surfaceMode": "light",
+      "defaultVaultAssets": {
+        "hero": "assets/vault/cinema-glacier-mirror-red.jpg",
+        "detail": "assets/vault/cinema-skybridge-horizon.jpg",
+        "compare": "assets/vault/cinema-vault-corridor.jpg",
+        "verified": "assets/vault/cinema-warm-afternoon.jpg"
+      }
+    },
+    {
+      "id": "lange-warm-paper",
+      "kind": "style",
+      "name": "蓝哥暖纸电影",
+      "summary": "铜制旋钮、磨砂铝与翡翠玻璃融进暖纸，声波随设备动作起伏。",
+      "forms": [
+        "软件实操教程",
+        "原理图解科普",
+        "效率工具拆解"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "架构分层",
+        "产品功能演示",
+        "效率技巧盘点"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/styles/lange-warm-paper/tokens.ts",
+      "defaultProps": {
+        "styleId": "lange-warm-paper"
+      },
+      "tokensEntry": "src/styles/lange-warm-paper/tokens.ts",
+      "defaultTemplateId": "software-tutorial",
+      "swatches": [
+        "#FAF6EE",
+        "#F3EDE1",
+        "#FFFFFF",
+        "#18191F",
+        "#EA580C",
+        "#0D9488",
+        "#BE123C"
+      ],
+      "safeArea": {
+        "landscape": {
+          "top": 64,
+          "right": 96,
+          "bottom": 132,
+          "left": 96
+        },
+        "portrait": {
+          "top": 210,
+          "right": 168,
+          "bottom": 440,
+          "left": 72
+        }
+      },
+      "audioBenchmark": {
+        "bgmStyle": "克制的教学轻节拍，保留口播动态，重要动作才给提示音",
+        "referenceNote": "画面演示不附带声音素材。旁白优先，按作品核对素材授权。",
+        "targetRmsDbfs": "-20.7 ~ -21.0 dBFS",
+        "peakCeilingDbfs": "-3.0 ~ -5.0 dBFS",
+        "sfxHints": [
+          "标题扫字轻风声",
+          "清单接触轻击",
+          "收尾印章低频轻触"
+        ],
+        "sfxPack": [
+          "whoosh-soft",
+          "keycap-click",
+          "result-chime"
+        ]
+      },
+      "coverGuideline": {
+        "headlineRule": "只留一个大数字或一句结论，焦糖橙仅强调一个对象",
+        "accentColor": "#EA580C",
+        "safeZoneNote": "横竖画幅均避开平台边栏和底部字幕区域"
+      },
+      "semanticScale": {
+        "neutral": {
+          "bg1": "#FAF6EE",
+          "bg2": "#F3EDE1",
+          "surface3": "#FFFFFF",
+          "surface4": "#F7F2E9",
+          "surface5": "#EEE6D9",
+          "border6": "#E4DDD0",
+          "border7": "#CFC6B6",
+          "border8": "#AA9D8B",
+          "solid9": "#8B8070",
+          "solid10": "#746959",
+          "ink11": "#5B564D",
+          "ink12": "#18191F"
+        },
+        "accent": {
+          "bg1": "#FFFCF8",
+          "bg2": "#FFF8F2",
+          "surface3": "#FFF2E8",
+          "surface4": "#FFE5D1",
+          "surface5": "#FFDAC0",
+          "border6": "#FBC5A3",
+          "border7": "#F3A77B",
+          "border8": "#EC8850",
+          "solid9": "#EA580C",
+          "solid10": "#C74A0A",
+          "ink11": "#A33B08",
+          "ink12": "#5A260F"
+        },
+        "success": {
+          "bg1": "#F9FDFC",
+          "bg2": "#F1FAF8",
+          "surface3": "#E9F7F5",
+          "surface4": "#D6F0EA",
+          "surface5": "#C1E6DE",
+          "border6": "#A4D7CC",
+          "border7": "#7CC2B8",
+          "border8": "#4EAEA2",
+          "solid9": "#0D9488",
+          "solid10": "#0B8076",
+          "ink11": "#086B62",
+          "ink12": "#104541"
+        },
+        "danger": {
+          "bg1": "#FFFAFB",
+          "bg2": "#FFF4F6",
+          "surface3": "#FFE8EC",
+          "surface4": "#FFDBE2",
+          "surface5": "#FCCCD5",
+          "border6": "#F4B4C2",
+          "border7": "#E891A5",
+          "border8": "#DB617F",
+          "solid9": "#BE123C",
+          "solid10": "#AA1036",
+          "ink11": "#971131",
+          "ink12": "#570D24"
+        }
+      },
+      "motionSpec": {
+        "revealSeconds": 0.48,
+        "lagSeconds": {
+          "near": 0.05,
+          "mid": 0.08333333333333333,
+          "far": 0.11666666666666667
+        }
+      },
+      "surfaceMode": "light",
+      "glassOverlay": "rgba(255,250,240,0.82)",
+      "vignetteCss": "radial-gradient(ellipse at 56% 44%, transparent 38%, #85623e29 100%)",
+      "defaultVaultAssets": {
+        "hero": "assets/vault/cinema-desert-monolith.jpg",
+        "detail": "assets/vault/cinema-warm-afternoon.jpg",
+        "compare": "assets/vault/cinema-skybridge-horizon.jpg",
+        "verified": "assets/vault/cinema-vault-corridor.jpg"
+      }
+    },
+    {
+      "id": "nordic-mist-blue",
+      "kind": "style",
+      "name": "冰川雾蓝",
+      "summary": "冰雾蓝白画布配深海蓝墨与钴蓝高光，呈现 Apple / Linear 浅色实验室的冷静通透感。",
+      "forms": [
+        "产品界面巡航",
+        "科技发布片",
+        "软件操作教程"
+      ],
+      "topics": [
+        "产品功能演示",
+        "AI 工具教程",
+        "代码与工作流"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/styles/nordic-mist-blue/tokens.ts",
+      "defaultProps": {
+        "styleId": "nordic-mist-blue"
+      },
+      "tokensEntry": "src/styles/nordic-mist-blue/tokens.ts",
+      "defaultTemplateId": "software-tutorial",
+      "swatches": [
+        "#EFF4FA",
+        "#17223B",
+        "#2563EB",
+        "#0891B2"
+      ],
+      "safeArea": {
+        "landscape": {
+          "top": 64,
+          "right": 96,
+          "bottom": 132,
+          "left": 96
+        },
+        "portrait": {
+          "top": 210,
+          "right": 168,
+          "bottom": 440,
+          "left": 72
+        }
+      },
+      "audioBenchmark": {
+        "bgmStyle": "干净的电子拨弦与短促确认音",
+        "referenceNote": "音频由作品工程按镜头节奏装配。",
+        "targetRmsDbfs": "-20.7 ~ -21.0 dBFS",
+        "peakCeilingDbfs": "-3.0 ~ -5.0 dBFS",
+        "sfxHints": [
+          "转焦时的短促气声",
+          "镜头交接低频落点",
+          "结果落定的短音"
+        ],
+        "sfxPack": [
+          "focus-pull",
+          "transient-hit",
+          "film-sweep"
+        ]
+      },
+      "coverGuideline": {
+        "headlineRule": "保留一个主物体与一句主标题，数字使用等高字形。",
+        "accentColor": "#2563EB",
+        "safeZoneNote": "主体和关键文字居中取景，竖版留出底部操作区。"
+      },
+      "semanticScale": {
+        "neutral": {
+          "bg1": "#EFF4FA",
+          "bg2": "#E5EDF7",
+          "surface3": "#FFFFFF",
+          "surface4": "#F6F9FD",
+          "surface5": "#E2EBF5",
+          "border6": "#CDD9EA",
+          "border7": "#B2C4DC",
+          "border8": "#8BA2C2",
+          "solid9": "#6B82A4",
+          "solid10": "#566C8E",
+          "ink11": "#435573",
+          "ink12": "#17223B"
+        },
+        "accent": {
+          "bg1": "#F7FAFF",
+          "bg2": "#EEF4FF",
+          "surface3": "#DFEAFE",
+          "surface4": "#C8DCFD",
+          "surface5": "#AAC8FB",
+          "border6": "#86AFF8",
+          "border7": "#5D91F4",
+          "border8": "#3874EE",
+          "solid9": "#2563EB",
+          "solid10": "#1D52CC",
+          "ink11": "#1844AD",
+          "ink12": "#162F6E"
+        },
+        "success": {
+          "bg1": "#F7FCFA",
+          "bg2": "#EFF8F3",
+          "surface3": "#DFF2E8",
+          "surface4": "#CCEADB",
+          "surface5": "#B2DDC9",
+          "border6": "#93CBB3",
+          "border7": "#71B599",
+          "border8": "#4A997F",
+          "solid9": "#13775F",
+          "solid10": "#13664F",
+          "ink11": "#14543F",
+          "ink12": "#123B30"
+        },
+        "danger": {
+          "bg1": "#FFFBFB",
+          "bg2": "#FFF4F5",
+          "surface3": "#FFE8EB",
+          "surface4": "#FFD8DF",
+          "surface5": "#FCC5D1",
+          "border6": "#F1A9B9",
+          "border7": "#E488A0",
+          "border8": "#D35D80",
+          "solid9": "#C52758",
+          "solid10": "#AC2150",
+          "ink11": "#931C44",
+          "ink12": "#54132B"
+        }
+      },
+      "motionSpec": {
+        "revealSeconds": 0.46,
+        "lagSeconds": {
+          "near": 0.05,
+          "mid": 0.08333333333333333,
+          "far": 0.11666666666666667
+        }
+      },
+      "surfaceMode": "light",
+      "glassOverlay": "rgba(247,250,255,0.86)",
+      "vignetteCss": "radial-gradient(ellipse at 52% 40%, transparent 42%, #17223b16 100%)",
+      "defaultVaultAssets": {
+        "hero": "assets/vault/cinema-skybridge-horizon.jpg",
+        "detail": "assets/vault/cinema-glacier-mirror-red.jpg",
+        "compare": "assets/vault/cinema-vault-corridor.jpg",
+        "verified": "assets/vault/cinema-warm-afternoon.jpg"
+      }
+    },
+    {
+      "id": "obsidian-glass",
+      "kind": "style",
+      "name": "暗黑发布会",
+      "summary": "冷蓝折光照亮墨黑玻璃，琥珀光线沿器材边缘游走。",
+      "forms": [
+        "科技发布片",
+        "软件实操教程",
+        "原理图解科普"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "产品功能演示",
+        "创作工作流"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/styles/obsidian-glass/tokens.ts",
+      "defaultProps": {
+        "styleId": "obsidian-glass"
+      },
+      "tokensEntry": "src/styles/obsidian-glass/tokens.ts",
+      "defaultTemplateId": "software-tutorial",
+      "swatches": [
+        "#07090F",
+        "#121826",
+        "#F0F5FA",
+        "#38BDF8",
+        "#F59E0B"
+      ],
+      "safeArea": {
+        "landscape": {
+          "top": 64,
+          "right": 96,
+          "bottom": 132,
+          "left": 96
+        },
+        "portrait": {
+          "top": 210,
+          "right": 168,
+          "bottom": 440,
+          "left": 72
+        }
+      },
+      "audioBenchmark": {
+        "bgmStyle": "稀疏合成器低音与短促的玻璃泛音",
+        "referenceNote": "音频由作品工程按镜头节奏装配。",
+        "targetRmsDbfs": "-20.7 ~ -21.0 dBFS",
+        "peakCeilingDbfs": "-3.0 ~ -5.0 dBFS",
+        "sfxHints": [
+          "转焦时的短促气声",
+          "镜头交接低频落点",
+          "结果落定的短音"
+        ],
+        "sfxPack": [
+          "focus-pull",
+          "transient-hit",
+          "film-sweep"
+        ]
+      },
+      "coverGuideline": {
+        "headlineRule": "保留一个主物体与一句主标题，数字使用等高字形。",
+        "accentColor": "#38BDF8",
+        "safeZoneNote": "主体和关键文字居中取景，竖版留出底部操作区。"
+      },
+      "semanticScale": {
+        "neutral": {
+          "bg1": "#07090F",
+          "bg2": "#0D111A",
+          "surface3": "#121826",
+          "surface4": "#192132",
+          "surface5": "#212C41",
+          "border6": "#2C394E",
+          "border7": "#394A60",
+          "border8": "#4A5E75",
+          "solid9": "#60788D",
+          "solid10": "#768FA5",
+          "ink11": "#ABC0D1",
+          "ink12": "#F0F5FA"
+        },
+        "accent": {
+          "bg1": "#07131C",
+          "bg2": "#091C29",
+          "surface3": "#0C2B3C",
+          "surface4": "#0F3A50",
+          "surface5": "#14485F",
+          "border6": "#1C5971",
+          "border7": "#256F89",
+          "border8": "#2B92B6",
+          "solid9": "#38BDF8",
+          "solid10": "#72D4FC",
+          "ink11": "#AADFFF",
+          "ink12": "#E2F5FF"
+        },
+        "success": {
+          "bg1": "#0C1614",
+          "bg2": "#0F201C",
+          "surface3": "#112E26",
+          "surface4": "#143D31",
+          "surface5": "#184C3D",
+          "border6": "#205F4D",
+          "border7": "#28775F",
+          "border8": "#349876",
+          "solid9": "#51D5A5",
+          "solid10": "#70E0B7",
+          "ink11": "#9AE8CE",
+          "ink12": "#D7F9ED"
+        },
+        "danger": {
+          "bg1": "#190F15",
+          "bg2": "#24121C",
+          "surface3": "#341925",
+          "surface4": "#472030",
+          "surface5": "#59263C",
+          "border6": "#713148",
+          "border7": "#923F59",
+          "border8": "#B64C6C",
+          "solid9": "#F46F90",
+          "solid10": "#FA88A1",
+          "ink11": "#FFABBF",
+          "ink12": "#FFE0E7"
+        }
+      },
+      "motionSpec": {
+        "revealSeconds": 0.46,
+        "lagSeconds": {
+          "near": 0.05,
+          "mid": 0.08333333333333333,
+          "far": 0.11666666666666667
+        }
+      },
+      "surfaceMode": "dark",
+      "glassOverlay": "rgba(18,24,38,0.74)",
+      "vignetteCss": "radial-gradient(ellipse at 62% 35%, transparent 27%, #020409b8 100%)",
+      "defaultVaultAssets": {
+        "hero": "assets/vault/cinema-aerial-metropolis.jpg",
+        "detail": "assets/vault/cinema-neon-rain.jpg",
+        "compare": "assets/vault/dark-mobile-studio.jpg",
+        "verified": "assets/vault/cinema-vault-corridor.jpg"
+      }
+    }
+  ],
+  "templates": [
+    {
+      "id": "software-tutorial",
+      "kind": "template",
+      "name": "软件实操教程（全片样板）",
+      "summary": "从计划模式的开场钩子进入焦点目录，推近录屏操作，拆解执行层级，落在资料档案。",
+      "forms": [
+        "软件实操教程",
+        "效率工具拆解"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "效率技巧盘点",
+        "产品功能演示"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/templates/software-tutorial/SoftwareTutorialVideo.tsx",
+      "defaultProps": {
+        "styleId": "lange-warm-paper",
+        "opening": {
+          "eyebrow": "效率工具实操 / 计划模式",
+          "focus": "先看方案",
+          "takeaway": "动手修改之前，留一次核对步骤的机会。"
+        },
+        "directory": {
+          "heading": "效率工具必会 · ",
+          "headingAccent": "8 招完整目录",
+          "statusPill": "INDEX / 03 OF 08",
+          "activeIndex": 2,
+          "items": [
+            {
+              "num": "01",
+              "name": "聊天分支",
+              "desc": "/fork 开新线不串台"
+            },
+            {
+              "num": "02",
+              "name": "截图提问",
+              "desc": "Ctrl+V 贴图直问方向"
+            },
+            {
+              "num": "03",
+              "name": "计划模式",
+              "desc": "先看修改方案与检查点"
+            },
+            {
+              "num": "04",
+              "name": "网页批注",
+              "desc": "直接框选错位元素发问"
+            },
+            {
+              "num": "05",
+              "name": "引导和排队",
+              "desc": "急事当场改，次要排好队"
+            },
+            {
+              "num": "06",
+              "name": "侧边聊天",
+              "desc": "选中一句话追问不打断"
+            },
+            {
+              "num": "07",
+              "name": "项目规则",
+              "desc": "AGENTS.md 固定交付标准"
+            },
+            {
+              "num": "08",
+              "name": "工作树并行",
+              "desc": "独立目录多任务不覆盖"
+            }
+          ]
+        },
+        "screencast": {
+          "stepLabel": "03 计划模式",
+          "chapterTitle": "点输入框旁「+」开启计划模式",
+          "hintText": "",
+          "progressText": "03 / 08",
+          "videoSrc": "",
+          "zoomScale": 1.48,
+          "focusXPercent": 32,
+          "focusYPercent": 78,
+          "caption": "先核对修改范围，再确认执行。",
+          "captionRailTitle": "操作提示",
+          "offscreenNote": "打开输入框旁的加号，选择计划模式。"
+        },
+        "concept": {
+          "heading": "计划如何落到执行？",
+          "highlightedLayer": 3,
+          "layers": [
+            {
+              "title": "任务",
+              "detail": "写下目标与可验收的结果"
+            },
+            {
+              "title": "上下文",
+              "detail": "对齐素材、约束与操作范围"
+            },
+            {
+              "title": "计划",
+              "detail": "核对步骤与检查点，再确认执行"
+            },
+            {
+              "title": "执行",
+              "detail": "逐项操作并核对产物"
+            }
+          ]
+        },
+        "ending": {
+          "badgeText": "效率工具实操 / 随片资料",
+          "headlineLine1": "把这次实操",
+          "headlineAccent": "收进档案。",
+          "actionButtonText": "评论区留言",
+          "commentKeyword": "计划",
+          "deliveryNote": "领取本期操作手册",
+          "docChecklist": [
+            "八项操作索引",
+            "计划模式步骤卡",
+            "执行前核对清单"
+          ]
+        }
+      },
+      "styleId": "lange-warm-paper",
+      "fps": 24,
+      "durationInFrames": 456,
+      "compositionIds": {
+        "16:9": "software-tutorial-landscape",
+        "9:16": "software-tutorial-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "opening.focus",
+          "label": "开场核心词",
+          "maxLength": 12
+        },
+        {
+          "path": "opening.takeaway",
+          "label": "开场副句",
+          "maxLength": 26
+        },
+        {
+          "path": "directory.headingAccent",
+          "label": "目录高亮标题"
+        },
+        {
+          "path": "screencast.chapterTitle",
+          "label": "实录章节标题"
+        },
+        {
+          "path": "concept.heading",
+          "label": "架构标题",
+          "maxLength": 18
+        },
+        {
+          "path": "ending.commentKeyword",
+          "label": "评论领文档关键词"
+        }
+      ],
+      "styleEdition": "editorial",
+      "motionTaxonomy": {
+        "component": "卡片・群组",
+        "trigger": "切换",
+        "scenario": "软件实操"
+      },
+      "visualJobs": [
+        "把开场、目录、实操、原理和结尾排成一条时间线"
+      ],
+      "layoutFamily": "tutorial-sequence",
+      "requiredMedia": "optional-video",
+      "antiPatterns": [
+        "只有一个概念时不必套整片样板"
+      ],
+      "chapters": [
+        {
+          "frame": 0,
+          "label": "01 开场钩子"
+        },
+        {
+          "frame": 84,
+          "label": "02 焦点目录"
+        },
+        {
+          "frame": 174,
+          "label": "03 推镜录屏"
+        },
+        {
+          "frame": 282,
+          "label": "04 架构原理"
+        },
+        {
+          "frame": 378,
+          "label": "05 档案收尾"
+        }
+      ],
+      "componentIds": [
+        "kinetic-hook-hero",
+        "directory-grid-card",
+        "screencast-focus-shell",
+        "layered-architecture-stack",
+        "ending-cta-card"
+      ],
+      "fxIds": [
+        "fx-cinematic-transitions"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "directory-grid-card",
+      "kind": "component",
+      "name": "目录总览与聚焦高亮卡",
+      "summary": "实体工作台照片与八项索引相对排布，当前章节从索引列抬升，主卡展开对应说明。",
+      "forms": [
+        "软件实操教程",
+        "效率工具拆解"
+      ],
+      "topics": [
+        "效率技巧盘点",
+        "AI 工具教程"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/DirectoryGridCard.tsx",
+      "defaultProps": {
+        "styleId": "lange-warm-paper",
+        "heading": "效率工具必会 · ",
+        "headingAccent": "8 招完整目录",
+        "statusPill": "从 01 聊天分支开始",
+        "activeIndex": 0,
+        "items": [
+          {
+            "num": "01",
+            "name": "聊天分支",
+            "desc": "/fork 开新线不串台"
+          },
+          {
+            "num": "02",
+            "name": "截图提问",
+            "desc": "Ctrl+V 贴图直问方向"
+          },
+          {
+            "num": "03",
+            "name": "计划模式",
+            "desc": "先看修改方案与检查点"
+          },
+          {
+            "num": "04",
+            "name": "网页批注",
+            "desc": "直接框选错位元素发问"
+          },
+          {
+            "num": "05",
+            "name": "引导和排队",
+            "desc": "急事当场改，次要排好队"
+          },
+          {
+            "num": "06",
+            "name": "侧边聊天",
+            "desc": "选中一句话追问不打断"
+          },
+          {
+            "num": "07",
+            "name": "项目规则",
+            "desc": "AGENTS.md 固定交付标准"
+          },
+          {
+            "num": "08",
+            "name": "工作树并行",
+            "desc": "独立目录多任务不覆盖"
+          }
+        ]
+      },
+      "styleId": "lange-warm-paper",
+      "fps": 24,
+      "durationInFrames": 96,
+      "compositionIds": {
+        "16:9": "directory-grid-card-landscape",
+        "9:16": "directory-grid-card-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "heading",
+          "label": "目录标题前缀"
+        },
+        {
+          "path": "headingAccent",
+          "label": "高亮标题"
+        },
+        {
+          "path": "statusPill",
+          "label": "右上角进度"
+        }
+      ],
+      "styleEdition": "editorial",
+      "motionTaxonomy": {
+        "component": "卡片・群组",
+        "trigger": "强调",
+        "scenario": "目录导航"
+      },
+      "visualJobs": [
+        "展示多章节并指出当前进度"
+      ],
+      "layoutFamily": "directory-grid",
+      "requiredMedia": "none",
+      "antiPatterns": [
+        "不把详细正文塞进目录格"
+      ]
+    },
+    {
+      "id": "screencast-focus-shell",
+      "kind": "component",
+      "name": "零遮挡录屏推镜壳",
+      "summary": "悬浮硬件视窗回正后推近操作热点，章节、操作提示与字幕沿视窗外侧排布。",
+      "forms": [
+        "软件实操教程",
+        "产品功能演示"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "产品功能演示"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/ScreencastFocusShell.tsx",
+      "defaultProps": {
+        "styleId": "nordic-mist-blue",
+        "stepLabel": "03 计划模式",
+        "chapterTitle": "点输入框旁「+」开启计划模式",
+        "hintText": "先核对修改范围",
+        "progressText": "03 / 08",
+        "videoSrc": "",
+        "zoomScale": 1.48,
+        "focusXPercent": 32,
+        "focusYPercent": 78,
+        "caption": "选择计划模式后，逐项核对待修改的文件和执行步骤。"
+      },
+      "styleId": "nordic-mist-blue",
+      "fps": 24,
+      "durationInFrames": 120,
+      "compositionIds": {
+        "16:9": "screencast-focus-shell-landscape",
+        "9:16": "screencast-focus-shell-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "stepLabel",
+          "label": "章节编号"
+        },
+        {
+          "path": "chapterTitle",
+          "label": "操作要点标题"
+        },
+        {
+          "path": "progressText",
+          "label": "右上角进度"
+        },
+        {
+          "path": "caption",
+          "label": "底部字幕"
+        }
+      ],
+      "styleEdition": "editorial",
+      "motionTaxonomy": {
+        "component": "界面互动",
+        "trigger": "强调",
+        "scenario": "软件实操"
+      },
+      "visualJobs": [
+        "先给录屏全景，再把视线引到实际按钮"
+      ],
+      "layoutFamily": "recording-window",
+      "requiredMedia": "optional-video",
+      "antiPatterns": [
+        "不要用贴纸盖住录屏正文或把模拟界面当真录屏"
+      ]
+    },
+    {
+      "id": "ending-cta-card",
+      "kind": "component",
+      "name": "结尾回顾 + 评论领文档卡",
+      "summary": "资料档案扇形展开，认证窗与清单依次落位，金属铭牌给出评论关键词。",
+      "forms": [
+        "软件实操教程",
+        "原理图解科普"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "效率技巧盘点"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/EndingCtaCard.tsx",
+      "defaultProps": {
+        "styleId": "lange-warm-paper",
+        "badgeText": "制作手记 · 终章",
+        "headlineLine1": "从选题到交付",
+        "headlineAccent": "一份制作手册。",
+        "actionButtonText": "在评论区留言",
+        "commentKeyword": "文档",
+        "deliveryNote": "领取完整流程与速查卡",
+        "docChecklist": [
+          "选题与口播模板",
+          "分镜与配乐基准",
+          "成片质检速查卡"
+        ]
+      },
+      "styleId": "lange-warm-paper",
+      "fps": 24,
+      "durationInFrames": 96,
+      "compositionIds": {
+        "16:9": "ending-cta-card-landscape",
+        "9:16": "ending-cta-card-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "badgeText",
+          "label": "顶部来源标记"
+        },
+        {
+          "path": "headlineLine1",
+          "label": "收口第一行"
+        },
+        {
+          "path": "headlineAccent",
+          "label": "高亮第二行"
+        },
+        {
+          "path": "commentKeyword",
+          "label": "评论关键词"
+        }
+      ],
+      "styleEdition": "editorial",
+      "motionTaxonomy": {
+        "component": "卡片・群组",
+        "trigger": "进场",
+        "scenario": "结尾行动"
+      },
+      "visualJobs": [
+        "预览资料并给出一个清晰的领取动作"
+      ],
+      "layoutFamily": "cta-split",
+      "requiredMedia": "none",
+      "antiPatterns": [
+        "不同时要求关注、转发和多个独立动作"
+      ]
+    },
+    {
+      "id": "kinetic-hook-hero",
+      "kind": "component",
+      "name": "电影扫光数字钩子",
+      "summary": "实景与雕塑慢推入焦，镜面扫光掠过一个核心数字，底部声波随镜头起伏。",
+      "forms": [
+        "软件实操教程",
+        "原理图解科普",
+        "效率工具拆解"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "效率技巧盘点"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/KineticHookHero.tsx",
+      "defaultProps": {
+        "styleId": "lange-warm-paper",
+        "eyebrow": "工作流实验 / 01",
+        "focus": "3 步",
+        "takeaway": "把重复操作交给工作流"
+      },
+      "styleId": "lange-warm-paper",
+      "fps": 30,
+      "durationInFrames": 90,
+      "compositionIds": {
+        "16:9": "kinetic-hook-hero-landscape",
+        "9:16": "kinetic-hook-hero-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "eyebrow",
+          "label": "顶部标尺文字",
+          "kind": "text",
+          "maxLength": 24
+        },
+        {
+          "path": "focus",
+          "label": "核心数字或结论",
+          "kind": "text",
+          "maxLength": 12
+        },
+        {
+          "path": "takeaway",
+          "label": "一句解释",
+          "kind": "text",
+          "maxLength": 26
+        }
+      ],
+      "motionTaxonomy": {
+        "component": "文字",
+        "trigger": "进场",
+        "scenario": "标题・Hero"
+      },
+      "visualJobs": [
+        "用遮罩扫字揭示一条结论",
+        "用一个超大数字在开场 3 秒建立焦点"
+      ],
+      "layoutFamily": "single-focus-hook",
+      "requiredMedia": "optional-image",
+      "antiPatterns": [
+        "不把多条卖点或两个并列数字放在同一画面"
+      ]
+    },
+    {
+      "id": "layered-architecture-stack",
+      "kind": "component",
+      "name": "三维架构爆炸图",
+      "summary": "四片悬浮层板展开为架构切面，数据穿过中央光柱，铭牌解释当前层。",
+      "forms": [
+        "软件实操教程",
+        "原理图解科普",
+        "效率工具拆解"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "原理动画拆解"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/LayeredArchitectureStack.tsx",
+      "defaultProps": {
+        "styleId": "lange-warm-paper",
+        "heading": "Agent 在哪一层？",
+        "highlightedLayer": 3,
+        "layers": [
+          {
+            "title": "模型",
+            "detail": "理解与生成"
+          },
+          {
+            "title": "协议",
+            "detail": "交接上下文和工具"
+          },
+          {
+            "title": "Agent",
+            "detail": "选择工具、推进任务"
+          },
+          {
+            "title": "工作流",
+            "detail": "把步骤串成结果"
+          }
+        ]
+      },
+      "styleId": "lange-warm-paper",
+      "fps": 30,
+      "durationInFrames": 144,
+      "compositionIds": {
+        "16:9": "layered-architecture-stack-landscape",
+        "9:16": "layered-architecture-stack-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "heading",
+          "label": "架构标题",
+          "kind": "text",
+          "maxLength": 18
+        },
+        {
+          "path": "highlightedLayer",
+          "label": "高亮层号（1–4）",
+          "kind": "number",
+          "min": 1,
+          "max": 4
+        },
+        {
+          "path": "layers.0.title",
+          "label": "L1 铭牌名称",
+          "maxLength": 16
+        },
+        {
+          "path": "layers.0.detail",
+          "label": "L1 铭牌解读",
+          "maxLength": 42
+        },
+        {
+          "path": "layers.1.title",
+          "label": "L2 铭牌名称",
+          "maxLength": 16
+        },
+        {
+          "path": "layers.1.detail",
+          "label": "L2 铭牌解读",
+          "maxLength": 42
+        },
+        {
+          "path": "layers.2.title",
+          "label": "L3 铭牌名称",
+          "maxLength": 16
+        },
+        {
+          "path": "layers.2.detail",
+          "label": "L3 铭牌解读",
+          "maxLength": 42
+        },
+        {
+          "path": "layers.3.title",
+          "label": "L4 铭牌名称",
+          "maxLength": 16
+        },
+        {
+          "path": "layers.3.detail",
+          "label": "L4 铭牌解读",
+          "maxLength": 42
+        }
+      ],
+      "motionTaxonomy": {
+        "component": "卡片・群组",
+        "trigger": "强调",
+        "scenario": "架构分层"
+      },
+      "visualJobs": [
+        "拆解模型、协议、Agent 与工作流的层级",
+        "沿连接路径突出一个关键层"
+      ],
+      "layoutFamily": "exploded-layer-stack",
+      "requiredMedia": "none",
+      "antiPatterns": [
+        "不把缺少层级关系的平行指标画成上下依赖"
+      ]
+    },
+    {
+      "id": "checklist-reveal-card",
+      "kind": "component",
+      "name": "逐项打勾与正反对比",
+      "summary": "按口播时刻揭示行动清单，支持左右正反对比，末尾以重力印章收口。",
+      "forms": [
+        "软件实操教程",
+        "原理图解科普",
+        "效率工具拆解"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "效率技巧盘点"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/ChecklistRevealCard.tsx",
+      "defaultProps": {
+        "styleId": "lange-warm-paper",
+        "heading": "交给 Agent 之前",
+        "mode": "checklist",
+        "stamp": "可以执行",
+        "items": [
+          {
+            "label": "写清交付结果",
+            "contrast": "只说「帮我弄一下」",
+            "cue": 0.68
+          },
+          {
+            "label": "指定允许改动的范围",
+            "contrast": "默认什么都能改",
+            "cue": 1.42
+          },
+          {
+            "label": "约定怎样算验收通过",
+            "contrast": "做完再决定标准",
+            "cue": 2.16
+          }
+        ]
+      },
+      "styleId": "lange-warm-paper",
+      "fps": 30,
+      "durationInFrames": 150,
+      "compositionIds": {
+        "16:9": "checklist-reveal-card-landscape",
+        "9:16": "checklist-reveal-card-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "heading",
+          "label": "清单标题",
+          "kind": "text",
+          "maxLength": 18
+        },
+        {
+          "path": "mode",
+          "label": "清单或正反对比",
+          "kind": "select",
+          "options": [
+            "checklist",
+            "compare"
+          ]
+        },
+        {
+          "path": "stamp",
+          "label": "末尾印章",
+          "kind": "text",
+          "maxLength": 10
+        }
+      ],
+      "styleEdition": "editorial",
+      "motionTaxonomy": {
+        "component": "卡片・群组",
+        "trigger": "强调",
+        "scenario": "数据对比・步骤推进"
+      },
+      "visualJobs": [
+        "随口播 cue 逐项打勾确认",
+        "左右对照模糊指令和可验收写法"
+      ],
+      "layoutFamily": "cue-checklist",
+      "requiredMedia": "none",
+      "antiPatterns": [
+        "不在一页放超过四项的检查清单",
+        "不把步骤清单当成定量图表"
+      ]
+    },
+    {
+      "id": "parallax-wall-hero",
+      "kind": "component",
+      "name": "五轨视差作品墙",
+      "summary": "五条斜轨反向滑行，前景监视器小窗播放多镜动态视频流（亦支持直接传入真实 MP4），镜面标题与读数同步落位。",
+      "forms": [
+        "科技发布片",
+        "原理图解科普"
+      ],
+      "topics": [
+        "产品功能演示",
+        "AI 工具教程"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/ParallaxWallHero.tsx",
+      "defaultProps": {
+        "title": "一镜成片",
+        "subtitle": "从一句指令，到一条完整的影像。",
+        "metricLabel": "已装载镜头",
+        "metricValue": 6,
+        "videoSrc": "",
+        "styleId": "nordic-mist-blue"
+      },
+      "styleId": "nordic-mist-blue",
+      "fps": 24,
+      "durationInFrames": 84,
+      "compositionIds": {
+        "16:9": "parallax-wall-hero-landscape",
+        "9:16": "parallax-wall-hero-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "title",
+          "label": "主标题",
+          "maxLength": 16
+        },
+        {
+          "path": "subtitle",
+          "label": "副题",
+          "maxLength": 40
+        },
+        {
+          "path": "metricLabel",
+          "label": "指标名称",
+          "maxLength": 24
+        },
+        {
+          "path": "metricValue",
+          "label": "指标终值",
+          "kind": "number",
+          "min": 0,
+          "max": 999999
+        },
+        {
+          "path": "videoSrc",
+          "label": "小窗视频地址（留空播动态演示）",
+          "maxLength": 2048
+        }
+      ],
+      "motionTaxonomy": {
+        "component": "摄影墙",
+        "trigger": "进场",
+        "scenario": "作品开场"
+      },
+      "visualJobs": [
+        "五条斜轨反向滑行，前景监视器小窗播放多镜动态视频流（亦支持直接传入真实 MP4），镜面标题与读数同步落位。"
+      ],
+      "layoutFamily": "tilted-parallax-wall",
+      "requiredMedia": "optional-video",
+      "antiPatterns": [
+        "长正文不宜与移动轨道同屏"
+      ]
+    },
+    {
+      "id": "versus-split-battle",
+      "kind": "component",
+      "name": "分屏实测对决",
+      "summary": "分割尺预备回拉后快速甩动、缓扫归位，两侧得分落定后盖下推荐章。",
+      "forms": [
+        "工具横评 PK",
+        "数据复盘拆解"
+      ],
+      "topics": [
+        "效率技巧盘点",
+        "AI 工具教程",
+        "产品功能演示"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/VersusSplitBattle.tsx",
+      "defaultProps": {
+        "heading": "同一批任务，两种解法",
+        "leftName": "远程控制",
+        "leftScore": 74,
+        "rightName": "本地引擎",
+        "rightScore": 90,
+        "verdict": "高频批处理，优先选本地引擎。",
+        "winner": "right",
+        "dimensions": [
+          {
+            "label": "启动速度",
+            "left": 64,
+            "right": 94
+          },
+          {
+            "label": "批量产出",
+            "left": 82,
+            "right": 88
+          },
+          {
+            "label": "离线能力",
+            "left": 76,
+            "right": 88
+          }
+        ],
+        "scoreLabel": "综合得分",
+        "scoreUnit": "分",
+        "footerLabel": "三项等权评分 · 演示样本",
+        "styleId": "nordic-mist-blue"
+      },
+      "styleId": "nordic-mist-blue",
+      "fps": 24,
+      "durationInFrames": 96,
+      "compositionIds": {
+        "16:9": "versus-split-battle-landscape",
+        "9:16": "versus-split-battle-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "heading",
+          "label": "对比标题",
+          "maxLength": 14
+        },
+        {
+          "path": "leftName",
+          "label": "方案 A 名称",
+          "maxLength": 8
+        },
+        {
+          "path": "leftScore",
+          "label": "方案 A 得分",
+          "kind": "number",
+          "min": 0,
+          "max": 100
+        },
+        {
+          "path": "rightName",
+          "label": "方案 B 名称",
+          "maxLength": 8
+        },
+        {
+          "path": "rightScore",
+          "label": "方案 B 得分",
+          "kind": "number",
+          "min": 0,
+          "max": 100
+        },
+        {
+          "path": "verdict",
+          "label": "推荐理由",
+          "maxLength": 22
+        },
+        {
+          "path": "winner",
+          "label": "推荐方",
+          "kind": "select",
+          "options": [
+            "right",
+            "left"
+          ]
+        }
+      ],
+      "styleEdition": "editorial",
+      "motionTaxonomy": {
+        "component": "双方案",
+        "trigger": "回扫",
+        "scenario": "工具横评 PK"
+      },
+      "visualJobs": [
+        "对照两套方案的三项表现",
+        "将推荐落在胜出方案旁"
+      ],
+      "layoutFamily": "split-verdict-stage",
+      "requiredMedia": "none",
+      "antiPatterns": [
+        "两侧评分应采用相同的单位、满分与计算方法。"
+      ]
+    }
+  ],
+  "fx": [
+    {
+      "id": "fx-cinematic-transitions",
+      "kind": "fx",
+      "name": "四式电影转场",
+      "summary": "用甩镜、斜切光刃、空间翻转或琥珀漏光交接两段实际画面。",
+      "forms": [
+        "科技发布片",
+        "原理图解科普"
+      ],
+      "topics": [
+        "产品功能演示",
+        "AI 工具教程"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/FxCinematicTransitions.tsx",
+      "defaultProps": {
+        "mode": "slash-wipe",
+        "fromImage": "",
+        "toImage": "",
+        "styleId": "obsidian-glass"
+      },
+      "styleId": "obsidian-glass",
+      "fps": 24,
+      "durationInFrames": 72,
+      "compositionIds": {
+        "16:9": "fx-cinematic-transitions-landscape",
+        "9:16": "fx-cinematic-transitions-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "mode",
+          "label": "转场方式",
+          "kind": "select",
+          "options": [
+            "whip-pan",
+            "slash-wipe",
+            "flip-3d",
+            "light-leak"
+          ]
+        },
+        {
+          "path": "fromImage",
+          "label": "前镜头图片",
+          "maxLength": 2048
+        },
+        {
+          "path": "toImage",
+          "label": "后镜头图片",
+          "maxLength": 2048
+        }
+      ],
+      "motionTaxonomy": {
+        "component": "镜头特效",
+        "trigger": "切换",
+        "scenario": "段落交接"
+      },
+      "visualJobs": [
+        "用甩镜、斜切光刃、空间翻转或琥珀漏光交接两段实际画面。"
+      ],
+      "layoutFamily": "optical-transition",
+      "requiredMedia": "optional-image",
+      "antiPatterns": [
+        "强烈转场留在有叙事转折的位置"
+      ]
+    },
+    {
+      "id": "fx-ambient-particles",
+      "kind": "fx",
+      "name": "光尘与胶片颗粒",
+      "summary": "在透明层上绘制确定性光尘、电子脉冲或细颗粒，可直接覆在录屏上。",
+      "forms": [
+        "科技发布片",
+        "原理图解科普"
+      ],
+      "topics": [
+        "产品功能演示",
+        "原理动画拆解"
+      ],
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "entry": "src/components/FxAmbientParticles.tsx",
+      "defaultProps": {
+        "mode": "amber-dust",
+        "intensity": 1,
+        "overlayOnly": false,
+        "styleId": "obsidian-glass"
+      },
+      "styleId": "obsidian-glass",
+      "fps": 24,
+      "durationInFrames": 72,
+      "compositionIds": {
+        "16:9": "fx-ambient-particles-landscape",
+        "9:16": "fx-ambient-particles-portrait"
+      },
+      "editableFields": [
+        {
+          "path": "mode",
+          "label": "粒子类型",
+          "kind": "select",
+          "options": [
+            "amber-dust",
+            "cyber-pulse",
+            "film-grain"
+          ]
+        },
+        {
+          "path": "intensity",
+          "label": "强度",
+          "kind": "number",
+          "min": 0,
+          "max": 2
+        }
+      ],
+      "motionTaxonomy": {
+        "component": "镜头特效",
+        "trigger": "持续",
+        "scenario": "空间氛围"
+      },
+      "visualJobs": [
+        "在透明层上绘制确定性光尘、电子脉冲或细颗粒，可直接覆在录屏上。"
+      ],
+      "layoutFamily": "transparent-atmosphere",
+      "requiredMedia": "none",
+      "antiPatterns": [
+        "录屏小字区域宜降低强度"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "dark-mobile-studio",
+      "name": "冷光手持手机",
+      "path": "assets/vault/dark-mobile-studio.jpg",
+      "sha256": "9c2bf29cb912c5b8c7c97e7c5d1fde1b6c8227ce47799243be7d26ed1089d425",
+      "kind": "asset",
+      "styleTags": [
+        "obsidian-glass"
+      ],
+      "topics": [
+        "AI 工具教程",
+        "手机派活",
+        "远程指令"
+      ],
+      "usage": "用于手机远程派活开场与斜切转场，竖幅保留手和设备的接触。",
+      "origin": "项目原创 AI 生成素材",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-warm-afternoon",
+      "name": "午后百叶窗暖阳书桌",
+      "path": "assets/vault/cinema-warm-afternoon.jpg",
+      "sha256": "1f5c36177d6b4ba651caf75836e9ce04db6b0967233aec00404ef3390d3680da",
+      "kind": "asset",
+      "styleTags": [
+        "lange-warm-paper"
+      ],
+      "topics": [
+        "口播观点金句",
+        "软件实操教程",
+        "数据分析复盘"
+      ],
+      "usage": "抹茶宣纸与晨曦杏桃温暖杂志胶片氛围",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-neon-rain",
+      "name": "赛博霓虹雨夜都市",
+      "path": "assets/vault/cinema-neon-rain.jpg",
+      "sha256": "97f531500daa1a4dfa54566f1325a266fc3bf776aee949a79bf74d85ff9024a3",
+      "kind": "asset",
+      "styleTags": [
+        "obsidian-glass"
+      ],
+      "topics": [
+        "产品功能演示",
+        "工具评测对比",
+        "口播观点金句"
+      ],
+      "usage": "深色主题视觉冲击、双透视对比与开场全谱系连切",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-vault-corridor",
+      "name": "博物馆光影策展长廊",
+      "path": "assets/vault/cinema-vault-corridor.jpg",
+      "sha256": "298a4d4747f388ad838e9569ac995e08b745ccf88a8062bcfabea99bbb215236",
+      "kind": "asset",
+      "styleTags": [
+        "nordic-mist-blue"
+      ],
+      "topics": [
+        "AI工作流拆解",
+        "产品功能演示",
+        "数据分析复盘"
+      ],
+      "usage": "素材沉淀库隐喻、手机实时渲染回显与空间叙事",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-aerial-metropolis",
+      "name": "航拍蓝调都市金色车流",
+      "path": "assets/vault/cinema-aerial-metropolis.jpg",
+      "sha256": "14626bb206467ed026fdd1003a8d4a1d7b03571efa797440f3450a6a357b6473",
+      "kind": "asset",
+      "styleTags": [
+        "obsidian-glass"
+      ],
+      "topics": [
+        "产品功能演示",
+        "数据分析复盘",
+        "工具评测对比"
+      ],
+      "usage": "开场深色赛博切换高反差主视觉与未来都市鸟瞰",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-skybridge-horizon",
+      "name": "云海悬空玻璃天桥",
+      "path": "assets/vault/cinema-skybridge-horizon.jpg",
+      "sha256": "c505e80603e58ccd93855c428aebe61f6c82265210e191a8565aeb783ce5e0b9",
+      "kind": "asset",
+      "styleTags": [
+        "nordic-mist-blue",
+        "lange-warm-paper"
+      ],
+      "topics": [
+        "AI工作流拆解",
+        "产品功能演示",
+        "口播观点金句"
+      ],
+      "usage": "科技与宏大视角对比、选型台视觉标杆",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-desert-monolith",
+      "name": "落日金沙与极简石亭",
+      "path": "assets/vault/cinema-desert-monolith.jpg",
+      "sha256": "aed9ad5236b26b58192d1020999d5bb8ba6bc4f2066d91a0f4f513e5ae11de14",
+      "kind": "asset",
+      "styleTags": [
+        "lange-warm-paper"
+      ],
+      "topics": [
+        "口播观点金句",
+        "数据分析复盘",
+        "AI工作流拆解"
+      ],
+      "usage": "强光影纵深人文自然大片与杂志分章大幕",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    },
+    {
+      "id": "cinema-glacier-mirror-red",
+      "name": "雪山镜湖与红衣旅人",
+      "path": "assets/vault/cinema-glacier-mirror-red.jpg",
+      "sha256": "bc942e11fb87704f50c0dc817fd60fa62126f7b622013c9379558216ec42ee4d",
+      "kind": "asset",
+      "styleTags": [
+        "nordic-mist-blue"
+      ],
+      "topics": [
+        "产品功能演示",
+        "口播观点金句",
+        "AI工作流拆解"
+      ],
+      "usage": "清透浅色系与高饱和红点缀的极致对称电影大片",
+      "origin": "蓝哥素材库 · 来源 Video Style Kit 开源社区版",
+      "redistributable": true
+    }
+  ]
+}

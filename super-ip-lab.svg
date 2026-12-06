@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-label="SUPER IP LAB">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2=".45" y2="1"><stop stop-color="#ab5b17"/><stop offset=".24" stop-color="#efbc58"/><stop offset=".48" stop-color="#fff0b0"/><stop offset=".7" stop-color="#e1a039"/><stop offset="1" stop-color="#99500c"/></linearGradient>
+<linearGradient id="s" x2="1" y2=".1"><stop stop-color="#ac651a"/><stop offset=".54" stop-color="#ffdc77"/><stop offset="1" stop-color="#fff5c6"/></linearGradient>
+</defs>
+<g transform="translate(-470 -90)" stroke="#9d661c" stroke-width="5" stroke-linejoin="round" paint-order="stroke">
+<path fill="url(#s)" d="M609 196H912L892 216H629Z"/>
+<path fill="url(#g)" d="M639 225H760V345L735 365V244H678V264ZM773 225H884L846 264V244H796V317L773 337ZM735 401L760 382V446L767 536L774 446V392L798 372V447L767 576L735 447Z"/>
+<path fill="url(#s)" d="M477 628L744 373Q863 279 1024 115Q885 285 760 389Z"/>
+</g></svg>
