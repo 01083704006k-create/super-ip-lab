@@ -1,0 +1,26 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>SUPER IP LAB · 审片</title>
+<style>body{background:#121210;color:#eee;text-align:center;font:15px system-ui;padding-top:35vh}small{color:#e0c692;letter-spacing:.3em}progress{accent-color:#dbbe85;width:210px}</style>
+<small>SUPER IP LAB</small><p id="msg">正在载入审片视频</p><progress id="bar"></progress>
+<script>
+(async()=>{try{
+let hex=location.hash.slice(1);if(!/^[0-9a-f]{64}$/.test(hex))throw Error('link')
+const key=await crypto.subtle.importKey('raw',Uint8Array.from(hex.match(/../g),n=>parseInt(n,16)),'AES-GCM',false,['decrypt'])
+async function load(name){
+ if(name==='media'){
+ const chunks=await Promise.all([0,1,2,3].map(async i=>{let r=await fetch('./m'+i);if(!r.ok)throw Error('network');let b=await r.arrayBuffer();bar.max=4;bar.value=bar.value+1;msg.innerText='正在载入视频 · '+bar.value*25+'%';return b}))
+ const buf=await new Blob(chunks).arrayBuffer()
+ return crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12))
+ }
+ const r=await fetch('./'+name);if(!r.ok)throw Error('network')
+ let bytes
+ if(name==='media'&&r.body&&r.headers.get('Content-Length')){
+ const reader=r.body.getReader(),chunks=[];let n=0;bar.max=+r.headers.get('Content-Length')
+ while(true){const {value,done}=await reader.read();if(done)break;chunks.push(value);bar.value=n+=value.length;msg.innerText='正在载入视频 · '+Math.min(100,Math.floor(100*n/bar.max))+'%'}
+ bytes=await new Blob(chunks).arrayBuffer()
+ }else bytes=await r.arrayBuffer()
+ return crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12)},key,bytes.slice(12))
+}
+const [a,b]=await Promise.all([load('screen'),load('media')]);let html=new TextDecoder().decode(a).replace('__MEDIA__',URL.createObjectURL(new Blob([b],{type:'video/mp4'})))
+document.open();document.write(html);document.close()
+}catch(e){msg.innerText=e.message==='link'||e.name==='OperationError'?'请使用完整的审片链接':'加载失败，请刷新或用系统浏览器打开';bar.hidden=true}})()
+</script></html>
